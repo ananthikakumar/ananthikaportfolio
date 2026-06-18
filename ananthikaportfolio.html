@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ananthika K | Portfolio</title>
+
+<style>
+    /* Navigation */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:rgba(0,0,0,0.9);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+    border-bottom:1px solid #222;
+}
+
+.logo{
+    color:var(--violet);
+    font-size:1.5rem;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:var(--violet);
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* Mobile Menu */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        padding:15px;
+    }
+
+    .nav-links{
+        margin-top:10px;
+        gap:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+    line-height:1.6;
+}
+
+:root{
+    --violet:#9d4edd;
+    --dark:#0d0d0d;
+    --card:#181818;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    flex-direction:column;
+    background:linear-gradient(to right,#0d0d0d,#220033);
+}
+
+header h1{
+    font-size:4rem;
+    color:var(--violet);
+}
+
+header h2{
+    font-size:1.5rem;
+    margin:10px 0;
+}
+
+header p{
+    max-width:700px;
+    color:#ccc;
+    padding:10px;
+}
+
+.btn{
+    margin-top:20px;
+    padding:12px 30px;
+    border:none;
+    background:var(--violet);
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px var(--violet);
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    color:var(--violet);
+    font-size:2.2rem;
+    margin-bottom:40px;
+}
+
+.about{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.skill-card{
+    background:var(--card);
+    padding:20px;
+    border-radius:15px;
+    border:1px solid #333;
+    transition:.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-8px);
+    border-color:var(--violet);
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:var(--card);
+    padding:25px;
+    border-radius:15px;
+    border-left:5px solid var(--violet);
+}
+
+.project-card:hover{
+    box-shadow:0 0 20px rgba(157,78,221,.4);
+}
+
+.education-card,
+.cert-card{
+    background:var(--card);
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    color:var(--violet);
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+    color:#999;
+}
+
+.socials{
+    margin-top:20px;
+}
+
+.socials a{
+    margin:0 10px;
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.socials a:hover{
+    color:var(--violet);
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:2.8rem;
+    }
+}
+</style>
+</head>
+<body>
+<!-- Navigation Bar -->
+<nav>
+    <div class="logo">ananthikakumar</div>
+
+    <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="ananthikaresume.pdf" download>Resume</a></li>
+    </ul>
+</nav>
+<header>
+    <h1>Ananthika K</h1>
+    <h2>Backend Developer | Software Engineer | Web Developer</h2>
+
+    <p>
+        Computer Science student passionate about Java, SQL, Data Structures,
+        REST APIs and scalable software development. Focused on building
+        efficient and reliable applications with strong problem-solving skills.
+    </p>
+
+    <a href="#contact" class="btn">Contact Me</a>
+</header>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+        <p>
+            I am a Computer Science & Design student with a strong foundation
+            in Java, SQL, OOP, Data Structures and Database Management.
+            I enjoy developing backend systems and web applications that solve
+            real-world problems. I continuously improve my technical skills
+            through projects, certifications and hands-on learning.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills">
+
+        <div class="skill-card">
+            <h3>Programming</h3>
+            <p>Java, C Fundamentals, SQL, NoSQL</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Web Technologies</h3>
+            <p>HTML, CSS, REST API Fundamentals</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Databases</h3>
+            <p>MySQL, MongoDB</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Tools</h3>
+            <p>Git, GitHub, VS Code</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Core Skills</h3>
+            <p>OOP, DSA, SDLC, Debugging</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Backend Development</h3>
+            <p>Java, Database Integration, Query Optimization</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects">
+
+        <div class="project-card">
+            <h3>Hostel Leave Management System</h3>
+            <p>
+                Streamlined hostel leave application process with leave
+                requests, approval workflow and status tracking.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Anonymous Feedback System</h3>
+            <p>
+                Secure platform for anonymous feedback collection,
+                promoting transparent communication and usability.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Food Donation Web Application</h3>
+            <p>
+                Connected food donors with organizations and individuals
+                through donation posting and request management.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">Education</h2>
+
+    <div class="education-card">
+        <h3>B.E Computer Science & Design</h3>
+        <p>Erode Sengunthar Engineering College</p>
+        <p>2024 - 2028</p>
+        <p>CGPA: 8.55 / 10</p>
+    </div>
+
+    <div class="education-card">
+        <h3>Higher Secondary Education</h3>
+        <p>Government Girls Higher Secondary School</p>
+        <p>2023 - 2024</p>
+        <p>72%</p>
+    </div>
+</section>
+
+<section id="certifications">
+    <h2 class="section-title">Certifications & Achievements</h2>
+
+    <div class="cert-card">
+        ✔ Completed Java Programming Internship at CodeSoft
+    </div>
+
+    <div class="cert-card">
+        ✔ HackerRank Java Programming Certificate
+    </div>
+
+    <div class="cert-card">
+        ✔ HackerRank SQL Programming Certificate
+    </div>
+
+    <div class="cert-card">
+        🏆 Secured 3rd Prize in Ideathon – Erode Sengunthar Engineering College (May 2025)
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="contact">
+
+        <p>📞 +91 9025920038</p>
+        <p>📧 ananthikakumar@gmail.com</p>
+        <p>📍 Tirupur, India</p>
+
+        <div class="socials">
+            <a href="https://github.com/ananthikakumar" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/ananthikakumar-857b59323/" target="_blank">LinkedIn</a>
+            <a href="https://leetcode.com/u/ananthikakumar/" target="_blank">LeetCode</a>
+            <a href="https://www.hackerrank.com/profile/ananthikakumar" target="_blank">HackerRank</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Ananthika K | Portfolio
+</footer>
+
+</body>
+</html>
